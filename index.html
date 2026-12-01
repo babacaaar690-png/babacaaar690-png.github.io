@@ -443,6 +443,19 @@ body.cv-open > :not(#cv-view):not(.bar) { display: none !important; }
 @keyframes playhead { from { left: 4%; } to { left: 96%; } }
 @keyframes ease { from { transform: translateX(0); } to { transform: translateX(250px); } }
 @media (prefers-reduced-motion: reduce) { .progress { display: none; } *, *::before, *::after { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
+
+/* Série à la une */
+.serie .lead { display: grid; grid-template-columns: minmax(0,1.25fr) minmax(0,1fr); gap: clamp(28px,5vw,64px); align-items: end; margin-bottom: 44px; }
+.serie .kicker { display: inline-block; font: 500 12px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--orange); border: 1px solid currentColor; border-radius: 99px; padding: 7px 12px; margin-bottom: 18px; }
+.serie h2 { margin: 0; font-size: clamp(38px, 5.4vw, 76px); line-height: 1.02; }
+.serie .syn p { color: var(--on-ink-muted); margin: 0 0 12px; }
+.serie .syn p.big { color: inherit; font-size: clamp(18px,1.6vw,21px); line-height: 1.45; }
+.serie .facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.serie .facts span { font: 500 12px/1 var(--mono); color: var(--gold); border: 1px solid var(--ink-3); border-radius: 99px; padding: 8px 11px; }
+.serie .duo { display: grid; grid-template-columns: minmax(0,2.4fr) minmax(0,1fr); gap: 20px; align-items: start; }
+.serie .clip video.v916 { aspect-ratio: 9/16; }
+.serie .yt { display: inline-flex; margin-top: 22px; }
+@media (max-width: 860px) { .serie .lead, .serie .duo { grid-template-columns: 1fr; } .serie .clip video.v916 { max-height: 78vh; } }
 </style>
 </head>
 <body>
@@ -450,7 +463,7 @@ body.cv-open > :not(#cv-view):not(.bar) { display: none !important; }
   <div class="wrap">
     <a class="logo" href="#top"><i aria-hidden="true"></i>Babacar Dieng</a>
     <nav aria-label="Sections">
-      <a href="#profil">Profil</a><a href="#expertise">Expertise</a><a href="#projets">Projets</a><a href="#video">Vidéos</a><a href="#parcours">Parcours</a><a href="#ia">IA</a>
+      <a href="#serie">Série</a><a href="#profil">Profil</a><a href="#expertise">Expertise</a><a href="#projets">Projets</a><a href="#video">Vidéos</a><a href="#parcours">Parcours</a><a href="#ia">IA</a>
     </nav>
     <div class="acts"><a class="cvbtn" href="#cv">CV</a><a class="cta mag" href="#contact">Me contacter</a></div>
   </div>
@@ -466,7 +479,7 @@ body.cv-open > :not(#cv-view):not(.bar) { display: none !important; }
         <p class="role">Designer graphique <span>&amp;</span> motion designer</p>
         <p class="intro">Technicien supérieur en art graphique et numérique. Je conçois des visuels, des vidéos et des animations qui transmettent un message avec clarté, cohérence et impact.</p>
         <div class="hero-actions">
-          <a class="btn solid mag" href="#projets">Voir les projets</a>
+          <a class="btn solid mag" href="#serie">Voir ma série animée</a>
           <a class="btn ghost mag" href="#cv">Voir mon CV</a>
         </div>
       </div>
@@ -486,6 +499,33 @@ body.cv-open > :not(#cv-view):not(.bar) { display: none !important; }
 </section>
 
 <main>
+  <section class="band ink serie" id="serie">
+    <div class="wrap">
+      <div class="cue"><b>00:00:01</b> À la une</div>
+      <div class="lead">
+        <div>
+          <span class="kicker">Nouvelle série · Saison 1 en diffusion</span>
+          <h2><span style="white-space:nowrap">Réveille-toi,</span> <em>Afrique</em></h2>
+        </div>
+        <div class="syn">
+          <p class="big">Dakar, quartier de la Médina. Assy, 24 ans, jeune ingénieure, cherche du travail depuis deux ans. Le jour où le poste qu'elle espérait est déjà pourvu, sa grand-mère Mame Bity lui dit une phrase qui va tout changer : « Ce que tu cherches dehors, tu l'as peut-être sous les yeux. »</p>
+          <p>Une série d'animation 3D en 8 saisons sur la jeunesse africaine, l'emploi et l'entrepreneuriat, diffusée sur la chaîne YouTube Sagesse d'Afrique.</p>
+          <div class="facts"><span>Création originale</span><span>Scénario</span><span>Animation 3D</span><span>Mise en scène &amp; lumière</span><span>Montage &amp; son</span></div>
+        </div>
+      </div>
+      <div class="duo">
+        <article class="clip">
+          <video controls preload="none" playsinline poster="img/poster-reveil-ep1.jpg"><source src="videos/reveil-episode1.mp4" type="video/mp4"></video>
+          <div class="cap"><span class="tag">Saison 1 · Épisode 1 · 1 min 38</span><h3>« 10 millions »</h3><p>Chaque année en Afrique, 10 à 12 millions de jeunes arrivent sur le marché du travail, pour environ 3 millions d'emplois formels (Banque africaine de développement). Assy est l'une d'eux.</p></div>
+        </article>
+        <article class="clip">
+          <video class="v916" controls preload="none" playsinline poster="img/poster-reveil-ba.jpg"><source src="videos/reveil-bande-annonce.mp4" type="video/mp4"></video>
+          <div class="cap"><span class="tag">Bande-annonce · format 9:16</span><h3>Les 8 saisons</h3><p>L'annonce de la série, pensée pour TikTok, Reels et Shorts.</p></div>
+        </article>
+      </div>
+      <a class="btn ghost mag yt" href="https://www.youtube.com/@sagesseafrique775" target="_blank" rel="noopener">Voir la série sur YouTube</a>
+    </div>
+  </section>
   <section class="band" id="profil">
     <div class="wrap">
       <div class="cue"><b>00:00:05</b> Profil</div>
