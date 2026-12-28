@@ -171,6 +171,10 @@ h2 { hyphens: manual; overflow-wrap: normal; }
 .kv dt { color: #9fc0af; font: 500 12px/1.9 var(--mono); text-transform: uppercase; }
 .kv dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
 @media (max-width: 860px) { .feature { grid-template-columns: 1fr; } }
+.ops { display: grid; gap: 20px; margin-top: 52px; }
+.ops > .feature, .ops > .reel { margin-top: 0; }
+.ops .clip { background: #fff; }
+
 
 .brands { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; margin-top: 22px; }
 .brand { background: #fff; border-radius: 14px; overflow: hidden; transition: transform .4s cubic-bezier(.2,.9,.2,1), box-shadow .4s; }
@@ -598,15 +602,44 @@ body.cv-open > :not(#cv-view):not(.bar) { display: none !important; }
         <p>Identités de marque, chartes graphiques, photographie documentaire et campagne financière.</p>
       </div>
 
+      <div class="ops">
       <article class="feature">
         <figure><img src="img/ape-sn02-2026.jpg" alt="Visuel de campagne de l'emprunt obligataire de l'État du Sénégal, 200 milliards FCFA"></figure>
         <div class="body">
-          <span class="tag">Projet professionnel · Invictus Capital &amp; Finance</span>
+          <span class="tag">Visuel de campagne · septembre 2026</span>
           <h3>APE SN02 2026 — État du Sénégal</h3>
           <p>Contribution à la conception des supports de communication et de marketing d'un emprunt obligataire par appel public à l'épargne.</p>
           <dl class="kv"><dt>Montant</dt><dd>200 milliards FCFA</dd><dt>Souscription</dt><dd>23 sept. – 13 oct. 2026</dd><dt>Émissions</dt><dd>3, 5, 7 et 10 ans</dd><dt>Taux</dt><dd>6,40 % à 6,95 %</dd></dl>
         </div>
       </article>
+        <div class="reel">
+        <article class="clip big">
+          <video controls preload="none" playsinline poster="img/poster-fctc-bidc.jpg"><source src="videos/fctc-bidc.mp4" type="video/mp4"></video>
+          <div class="cap"><span class="tag">Film publicitaire · 1 min 26</span><h3>FCTC BIDC — 63 milliards FCFA</h3><p>Film de présentation d'un fonds commun de titrisation : images, motion design, chiffres animés et voix off.</p></div>
+        </article>
+        </div>
+      <article class="feature">
+        <figure><img src="img/sukuk-ijara-2026.jpg" alt="Visuel de campagne du Sukuk Ijara État du Sénégal 2026, 400 milliards FCFA" loading="lazy"></figure>
+        <div class="body">
+          <span class="tag">Visuel de campagne · décembre 2026</span>
+          <h3>Sukuk Ijara — État du Sénégal 2026</h3>
+          <p>Conception du visuel de l'appel public à l'épargne conforme aux principes de la finance islamique.</p>
+          <dl class="kv"><dt>Montant</dt><dd>400 milliards FCFA</dd><dt>Souscription</dt><dd>22 – 29 déc. 2026</dd><dt>Tranches</dt><dd>7, 10 et 15 ans</dd><dt>Taux</dt><dd>6,75 % à 7,10 %</dd></dl>
+        </div>
+      </article>
+        <div class="reel">
+        <article class="clip big">
+          <a class="poster" href="https://www.youtube.com/watch?v=v65lkiZZUgU" target="_blank" rel="noopener" aria-label="Voir le film Sukuk Ijara sur YouTube"><img src="img/poster-sukuk-ijara.jpg" alt="Sukuk Ijara État du Sénégal 2026 : 400 milliards FCFA" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <div class="cap"><span class="tag">Spot TV · diffusé sur TFM et RTS 1 · décembre 2026</span><h3>Sukuk Ijara — État du Sénégal 2026</h3><p>Spot de l'appel public à l'épargne de 400 milliards FCFA : montage, motion design, habillage et déclinaisons pour la télévision, le mobile et une version en wolof. Diffusé sur TFM et RTS 1.</p>
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=v65lkiZZUgU" target="_blank" rel="noopener">Film 16:9</a>
+              <a href="https://www.facebook.com/Socialnetlink/videos/1970927364273209/" target="_blank" rel="noopener">Version mobile 9:16</a>
+              <a href="https://www.youtube.com/watch?v=Tsoh28pbArI" target="_blank" rel="noopener">Version wolof</a>
+            </div>
+          </div>
+        </article>
+        </div>
+      </div>
 
       <div class="mosaic">
         <figure><img src="img/charte-naat-2.jpg" alt="Charte graphique NAAT : logos, palette de couleurs, typographie et exemples d'application"></figure>
@@ -762,20 +795,6 @@ body.cv-open > :not(#cv-view):not(.bar) { display: none !important; }
       <div class="cue"><b>00:00:41</b> Audiovisuel</div>
       <h2>Vidéo &amp; <em>motion design</em></h2>
       <div class="reel">
-        <article class="clip big">
-          <a class="poster" href="https://www.youtube.com/watch?v=v65lkiZZUgU" target="_blank" rel="noopener" aria-label="Voir le film Sukuk Ijara sur YouTube"><img src="img/poster-sukuk-ijara.jpg" alt="Sukuk Ijara État du Sénégal 2026 : 400 milliards FCFA" loading="lazy"><span class="play" aria-hidden="true"></span></a>
-          <div class="cap"><span class="tag">Spot TV · diffusé sur TFM et RTS 1 · décembre 2026</span><h3>Sukuk Ijara — État du Sénégal 2026</h3><p>Spot de l'appel public à l'épargne de 400 milliards FCFA : montage, motion design, habillage et déclinaisons pour la télévision, le mobile et une version en wolof. Diffusé sur TFM et RTS 1.</p>
-            <div class="links">
-              <a href="https://www.youtube.com/watch?v=v65lkiZZUgU" target="_blank" rel="noopener">Film 16:9</a>
-              <a href="https://www.facebook.com/Socialnetlink/videos/1970927364273209/" target="_blank" rel="noopener">Version mobile 9:16</a>
-              <a href="https://www.youtube.com/watch?v=Tsoh28pbArI" target="_blank" rel="noopener">Version wolof</a>
-            </div>
-          </div>
-        </article>
-        <article class="clip big">
-          <video controls preload="none" playsinline poster="img/poster-fctc-bidc.jpg"><source src="videos/fctc-bidc.mp4" type="video/mp4"></video>
-          <div class="cap"><span class="tag">Film d'opération · 1 min 26</span><h3>FCTC BIDC — 63 milliards FCFA</h3><p>Film de présentation d'un fonds commun de titrisation : images, motion design, chiffres animés et voix off.</p></div>
-        </article>
         <article class="clip">
           <video controls preload="none" playsinline poster="img/poster-icf-innovation.jpg"><source src="videos/icf-innovation.mp4" type="video/mp4"></video>
           <div class="cap"><span class="tag">Motion design · 1 min 04</span><h3>Innovation financière</h3><p>La technologie au service des services financiers : interfaces animées et voix off.</p></div>
